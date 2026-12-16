@@ -5,7 +5,6 @@ class Sbx < Formula
   desc "Run coding agents in microVM sandboxes"
   homepage "https://github.com/shebashio/sandbox"
   url "https://github.com/shebashio/sandbox/releases/download/v0.1.0/sbx-0.1.0-darwin-arm64.tar.gz"
-  version "0.1.0"
   sha256 "6e6b0747df44b4bd60c165a3c3cb09b14c2aeb29a1040df63533b860ebda99c0"
 
   depends_on arch: :arm64
