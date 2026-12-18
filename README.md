@@ -1,6 +1,8 @@
 # SHE BASH Homebrew tap
 
 ```bash
+brew tap shebashio/tap
+brew trust --formula shebashio/tap/sbx   # Homebrew loads only trusted tap formulae
 brew install shebashio/tap/sbx
 ```
 
