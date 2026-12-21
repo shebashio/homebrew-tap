@@ -1,11 +1,12 @@
 # Homebrew formula for SHE BASH Sandbox, rendered by scripts/package.sh
-# (0.3.0 and cc221f8baf82f2e0861aa5177e921c02ed8712edb889a2d374350e5ea84a5ab0 filled in) and published to the tap with each
-# release. It installs the release tarball's signed binaries and guest.
+# (which fills in the version and the tarball's sha256) and published to the
+# tap with each release. It installs the release tarball's signed binaries
+# and guest.
 class Sbx < Formula
   desc "Run coding agents in microVM sandboxes"
   homepage "https://github.com/shebashio/sandbox"
-  url "https://github.com/shebashio/sandbox/releases/download/v0.3.0/sbx-0.3.0-darwin-arm64.tar.gz"
-  sha256 "cc221f8baf82f2e0861aa5177e921c02ed8712edb889a2d374350e5ea84a5ab0"
+  url "https://github.com/shebashio/sandbox/releases/download/v0.4.0/sbx-0.4.0-darwin-arm64.tar.gz"
+  sha256 "02cbf56af3d5a07093939a99a053b8f8759b85a55479ce6b5ff7edf80970ac23"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
