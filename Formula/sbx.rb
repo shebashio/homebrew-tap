@@ -5,8 +5,8 @@
 class Sbx < Formula
   desc "Run coding agents in microVM sandboxes"
   homepage "https://github.com/shebashio/sandbox"
-  url "https://github.com/shebashio/sandbox/releases/download/v0.4.0/sbx-0.4.0-darwin-arm64.tar.gz"
-  sha256 "02cbf56af3d5a07093939a99a053b8f8759b85a55479ce6b5ff7edf80970ac23"
+  url "https://github.com/shebashio/sandbox/releases/download/v0.5.1/sbx-0.5.1-darwin-arm64.tar.gz"
+  sha256 "9ccd499e2ad7f435155ad30625b27c86b9af7fe676d30a9d0ce38bb404f1f7db"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
@@ -28,13 +28,14 @@ class Sbx < Formula
       Start the daemon now and at login:
         brew services start sbx
       or, equivalently, with sbx's own launchd agent:
-        sbx daemon install
+        sbx --local daemon install
     EOS
   end
 
   test do
     assert_match version.to_s, shell_output("#{bin}/sbx --version")
     assert_match version.to_s, shell_output("#{bin}/sbxd --version")
-    assert_match "io.shebash.sbxd", shell_output("#{bin}/sbx daemon install --print")
+    assert_match "--cluster", shell_output("#{bin}/sbx ls --help")
+    assert_match "io.shebash.sbxd", shell_output("#{bin}/sbx --local daemon install --print")
   end
 end
